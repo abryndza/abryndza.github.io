@@ -8,7 +8,7 @@ export const Footer = () => {
       <div className="flex flex-col items-center justify-between border-t border-border py-6 tablet:flex-row-reverse tablet:py-4">
         <SocialLinks />
 
-        <div className="my-2 flex flex-col items-center gap-1 text-sm text-muted-foreground tablet:items-start">
+        <div className="my-2 flex flex-col items-center gap-1 text-center text-sm text-muted-foreground tablet:items-start tablet:text-left">
           <span>© {year} Adam Bryndza</span>
           <span>
             Wygląd mocno inspirowany motywem{" "}
