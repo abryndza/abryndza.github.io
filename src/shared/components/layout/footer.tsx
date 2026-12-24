@@ -22,7 +22,7 @@ export const Footer = () => {
             </a>{" "}
             (
             <a
-              href="https://github.com/abryndza/abryndza.github.io/blob/main/THIRD_PARTY_NOTICES.md"
+              href="https://github.com/abryndza/abryndza.github.io/blob/master/THIRD_PARTY_NOTICES.md"
               target="_blank"
               rel="noopener noreferrer"
               className="underline hover:text-accent"
