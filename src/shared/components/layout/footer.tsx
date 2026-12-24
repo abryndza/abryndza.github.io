@@ -8,9 +8,30 @@ export const Footer = () => {
       <div className="flex flex-col items-center justify-between border-t border-border py-6 tablet:flex-row-reverse tablet:py-4">
         <SocialLinks />
 
-        <span className="my-2 text-sm text-muted-foreground">
-          © {year} Adam Bryndza
-        </span>
+        <div className="my-2 flex flex-col items-center gap-1 text-sm text-muted-foreground tablet:items-start">
+          <span>© {year} Adam Bryndza</span>
+          <span>
+            Wygląd mocno inspirowany motywem{" "}
+            <a
+              href="https://github.com/satnaing/astro-paper"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline hover:text-accent"
+            >
+              AstroPaper
+            </a>{" "}
+            (
+            <a
+              href="https://github.com/abryndza/abryndza.github.io/blob/main/THIRD_PARTY_NOTICES.md"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline hover:text-accent"
+            >
+              licencja MIT
+            </a>
+            )
+          </span>
+        </div>
       </div>
     </footer>
   );
