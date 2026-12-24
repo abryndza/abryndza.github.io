@@ -8,30 +8,27 @@ export const Footer = () => {
       <div className="flex flex-col items-center justify-between border-t border-border py-6 tablet:flex-row-reverse tablet:py-4">
         <SocialLinks />
 
-        <div className="my-2 flex flex-col items-center gap-1 text-center text-sm text-muted-foreground tablet:items-start tablet:text-left">
-          <span>© {year} Adam Bryndza</span>
-          <span>
-            Wygląd mocno inspirowany motywem{" "}
-            <a
-              href="https://github.com/satnaing/astro-paper"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline hover:text-accent"
-            >
-              AstroPaper
-            </a>{" "}
-            (
-            <a
-              href="https://github.com/abryndza/abryndza.github.io/blob/master/THIRD_PARTY_NOTICES.md"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline hover:text-accent"
-            >
-              licencja MIT
-            </a>
-            )
-          </span>
-        </div>
+        <p className="my-2 text-center text-sm text-muted-foreground tablet:text-left">
+          © {year} Adam Bryndza · Inspired by{" "}
+          <a
+            href="https://github.com/satnaing/astro-paper"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline hover:text-accent"
+          >
+            AstroPaper
+          </a>{" "}
+          (
+          <a
+            href="https://github.com/abryndza/abryndza.github.io/blob/master/THIRD_PARTY_NOTICES.md"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline hover:text-accent"
+          >
+            MIT
+          </a>
+          )
+        </p>
       </div>
     </footer>
   );
